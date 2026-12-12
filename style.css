@@ -1,0 +1,36 @@
+body {
+    background-color: teal; /* color of the backgrounddd */
+    background-image: url("gifs/chiikawa-chiikabu.gif") /* this is the background gif */
+}
+
+h1,
+h3 {
+    text-align: center;
+
+}
+
+.audio.mover {
+    text-align: center;
+}
+
+.button.w.link {
+    text-align: center;
+}
+
+.button {
+    display: block;
+    width: fit-content;
+    margin: 10px auto;
+    padding: 1px 6px;
+    border: 1px outset buttonface;
+    border-radius: 3px;
+    color: buttontext;
+    background-color: buttonface;
+    text-decoration: none;
+}
+
+.quebecois {
+    position: absolute;
+    height: 1000px;
+    left: 200px;
+}
